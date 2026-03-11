@@ -1,0 +1,67 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  background-color: #F7FAFC;
+  color: #2D3748;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Roboto Mono for data/numbers */
+.font-mono {
+  font-family: 'Roboto Mono', monospace;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #CBD5E0;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #A0AEC0;
+}
+
+/* Ant Design overrides */
+.ant-layout {
+  min-height: 100vh;
+  background: #F7FAFC !important;
+}
+
+.ant-layout-sider {
+  background: #1A365D !important;
+}
+
+.ant-menu-dark {
+  background: transparent !important;
+}
+
+.ant-card {
+  border-radius: 8px !important;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.08) !important;
+}
+
+.ant-table-thead > tr > th {
+  background: #F7FAFC !important;
+  font-weight: 600 !important;
+  color: #2D3748 !important;
+}
+
+.ant-tag {
+  border-radius: 4px !important;
+}
+
+#root {
+  min-height: 100vh;
+}
